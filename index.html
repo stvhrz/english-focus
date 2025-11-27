@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Інтерактивний тренажер з англійської граматики">
+    <title>English Focus | Grammar Trainer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/197/197374.png">
+</head>
+<body>
+
+    <div class="glass-card">
+        <header>
+            <div class="header-top">
+                <div class="brand">
+                    <i class="fas fa-check-double accent-icon"></i>
+                    <span class="app-name">Focus English</span>
+                </div>
+                <button id="theme-toggle" class="icon-btn" aria-label="Змінити тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progress"></div>
+            </div>
+        </header>
+
+        <main id="game-area" class="fade-in">
+            </main>
+
+        <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+
+        <footer>
+            <button id="check-btn" class="main-btn hidden">Перевірити</button>
+            <button id="next-btn" class="main-btn hidden">Далі <i class="fas fa-arrow-right"></i></button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
